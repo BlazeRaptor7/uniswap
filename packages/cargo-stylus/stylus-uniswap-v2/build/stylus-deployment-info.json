@@ -1,13 +1,13 @@
 {
   "network": "arbitrum-sepolia",
-  "deployer_address": "0x5bc6f16Ca189D3C8d3Fbaf367611fB04a0B7b309",
+  "deployer_address": "0x3cd525b82dC88a32f18f86aa8cdE692408C767A7",
   "cache_manager_address": "",
-  "token0_address": "0xf787c39812b008588b825d73933b16c91d8526e8",
-  "token0_tx": "0xb6e0c4a52d99698d5352b20024c87483aec10a97b1c56ef2f3dbf7f4ff0f2bda",
-  "token1_address": "0xd373f49c3fca04098a66adeba0f225cab172a10a",
-  "token1_tx": "0xb044292b42b972e99e147d8b24a363357b507d5c25fcd79ca32dbc6a75c0b322",
-  "uniswap_address": "0x40b694c75b4e509aa8cbe9993a37af9546ce36e8",
-  "uniswap_tx": "0x12a37b0e7cfafbc7d3763cc816cc83bb8f477f2404bed75915be26227d4b426d",
+  "token0_address": "0x3e7d020a7748edf753381138b69cbbac96e3eab8",
+  "token0_tx": "0x6b94c9c08c2ed480192338b0041cda4aee18f297614f5489f56d439a305dc598",
+  "token1_address": "0x8fa13ff654c1a6f75cbae75e646e0a8aafced919",
+  "token1_tx": "0x8c2c5ba178bddf1bd3d4d9d37feca551ca36777ba279d0e395c636b388f2e363",
+  "uniswap_address": "0x34b74670fb990eae8b1f71bbc335f55f077a61c2",
+  "uniswap_tx": "0x594dfedc2df7801a1ec45b2c5b02b5ded9530a2d84151dc207e49d9b2d2ec733",
   "rpc_url": "https://sepolia-rollup.arbitrum.io/rpc",
-  "deployment_time": "2025-07-24T17:10:09Z"
+  "deployment_time": "2025-08-21T07:04:21Z"
 }
